@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #container{
+            display:flex;
+            flex-direction:column ;
+            justify-content: center;
+            align-items: center;
+            background-color: green;
+            height: 100vh;
+            
+
+        }
+        button{
+            width: 150px;
+            height: 50px;
+            border-radius: 8px;
+            margin: 10px;
+            cursor: pointer;
+            
+        }
+        #eat{
+            background-color:  blueviolet;
+            color: black;
+        }
+        #play{
+            background-color:antiquewhite;
+            color: black;
+
+        }
+        #sleep{
+            background-color:goldenrod;
+            color: black;
+        }
+        #robo_image{
+            width: 200px;
+            height: 200px;
+            border-radius: 5px;
+            
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <div id="container">
+        <div>
+            <img id="robo_image"src="https://media.tenor.com/HsFZaBnb0NMAAAAi/agenciamdw-robot.gif"/>
+        </div>
+    <div>
+    <button id="eat" onclick="roboeating()">eat</button>
+    <button id="play" onclick="roboplaying()">play</button>
+    <button id="sleep" onclick="robosleeping()">sleep</button>
+    </div>
+    </div>
+    <script>
+        function roboeating(){
+            let a = document.getElementById("robo_image")
+            a.src = "https://media1.tenor.com/m/p80gl7S2F8kAAAAd/lego-popcorn.gif"
+            console.log("roboeating")
+        }
+
+        function roboplaying(){
+            let a = document.getElementById("robo_image")
+            a.src = "https://media.tenor.com/QYRuhct0Mq4AAAAi/playstation-dance.gif"
+            console.log("roboplaying")
+        }
+
+        function robosleeping(){
+            let a = document.getElementById("robo_image")
+            a.src = "https://media1.tenor.com/m/5nvVhGATuJ0AAAAC/sleep-well-good-night.gif"
+            console.log("robosleeping")
+        }
+    </script>
+</body>
+</html>
